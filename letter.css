@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe4ec, #ffb6c8, #fff0f5);
+    font-family: Arial, sans-serif;
+}
+
+.letter-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.letter-paper {
+    width: 600px;
+    min-height: 750px;
+    background: #fffaf0;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    animation: paperAppear 1.2s ease-out;
+}
+
+.letter-paper h1 {
+    text-align: center;
+    color: #b83250;
+    font-size: 28px;
+}
+.poem {
+    color: #000000;
+    background: #ffeaf0;
+    border: 2px solid #d93659;
+    border-radius: 10px;
+    padding: 20px;
+}
+.love-ending {
+    text-align: center;
+    color: #d93659;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+.signature {
+    text-align: right;
+    color: #d93659;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 40px;
+}
+.flowers {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    margin-top: 20px;
+}
+
+.peony {
+    position: absolute;
+    width: 180px;
+    height: auto;
+}
+
+.left-peony {
+    left: 0;
+    bottom: 0;
+    transform: scaleX(-1);
+}
+.center-peony {
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+}
+
+.right-peony {
+    right: 0;
+    bottom: 0;
+}
+@keyframes paperAppear {
+    from {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+@media (max-width: 600px) {
+
+    .letter-paper {
+        width: 95%;
+        min-height: 700px;
+        padding: 20px;
+    }
+
+    .letter-paper h1 {
+        font-size: 22px;
+    }
+
+    .poem {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .poem p {
+        margin-bottom: 12px;
+    }
+    .flowers {
+        height: 110px;
+        margin-top: 15px;
+    }
+
+    .peony {
+        width: 100px;
+    }
+    .love-ending {
+        font-size: 17px;
+        margin-top: 18px;
+    }
+
+    .signature {
+        font-size: 16px;
+        margin-top: 25px;
+    }
+
+}
