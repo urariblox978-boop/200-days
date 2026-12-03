@@ -2,8 +2,15 @@ alert("JavaScript подключился!");
 
 // Кнопка «Нет»
 const noBtn = document.getElementById("noBtn");
+let noAttempts = 0;
 
 function moveButton() {
+    noAttempts++;
+
+    if (noAttempts > 3) {
+        window.location.href = "no.html";
+        return;
+    }
     const maxX = window.innerWidth - noBtn.offsetWidth;
     const maxY = window.innerHeight - noBtn.offsetHeight;
 
@@ -42,9 +49,9 @@ const envelope = document.getElementById("envelope");
 
 seal.addEventListener("click", () => {
     seal.style.display = "none";
+    document.querySelector(".seal-hint").style.display = "none";
     envelope.classList.add("open");
 });
-
 
 // Кнопка «Прочесть»
 const readBtn = document.getElementById("readBtn");

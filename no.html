@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для тебя ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffe4ec, #ffb6c8, #fff0f5);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #c93655;
+            font-size: 30px;
+            margin-bottom: 35px;
+            opacity: 0;
+            filter: blur(10px);
+            animation: appear 1.5s ease forwards;
+        }
+
+        a {
+            text-decoration: none;
+            background: #d93659;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-size: 18px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: slideUp 1s ease 1.5s forwards;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        a:hover {
+            transform: scale(1.08);
+            background: #bd294b;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                filter: blur(10px);
+            }
+
+            to {
+                opacity: 1;
+                filter: blur(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>а я старался для тебя...</h1>
+
+    <a href="index.html">Начать сначала:(</a>
+
+</body>
+</html>

@@ -105,7 +105,7 @@ margin-right: auto;
     box-shadow: 0 4px 10px rgba(120, 0, 30, 0.3);
 }
 
-.envelope p {
+.envelope > p:not(.seal-hint) {
     color: #b83250;
     font-size: 20px;
     font-weight: bold;
@@ -208,4 +208,11 @@ margin-left: -130px;
     background: #d93659;
     color: white;
     border-radius: 20px;
+}
+.seal-hint {
+    color: #c93655;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
 }
