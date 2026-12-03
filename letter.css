@@ -134,3 +134,21 @@ body {
     }
 
 }
+.surprise-btn {
+    display: block;
+    width: fit-content;
+    margin: 25px auto 0;
+    padding: 13px 28px;
+    background: #d93659;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.surprise-btn:hover {
+    background: #b82043;
+    transform: scale(1.06);
+}
